@@ -51,6 +51,9 @@ Notes:
 
 ## Release History
 
+### v1.7.0 (2026-12-02)
+* Updated System.Drawing.Common package dependency to v11.0.0.
+
 ### v1.6.1 (2026-08-23)
 * Lowered System.Drawing.Common package dependency to v10.0.0 for increased compatibility.
 

@@ -6,7 +6,7 @@ namespace Freedom35.ImageProcessing.Tests
     /// <summary>
     /// Helper methods to assist testing
     /// </summary>
-    static class TestImage
+    internal static class TestImage
     {
         public static Image FromResource(string resourcePath)
         {

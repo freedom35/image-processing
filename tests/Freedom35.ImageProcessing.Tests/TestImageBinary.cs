@@ -5,7 +5,8 @@ using System.Drawing;
 namespace Freedom35.ImageProcessing.Tests
 {
     [TestClass]
-    public class TestImageBinary
+    [OSCondition(OperatingSystems.Windows)]
+    public sealed class TestImageBinary
     {
         [DataRow("Freedom35.ImageProcessing.Tests.Resources.clock.bmp")]
         [DataRow("Freedom35.ImageProcessing.Tests.Resources.clock.jpg")]

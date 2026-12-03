@@ -4,7 +4,8 @@ using System.Drawing;
 namespace Freedom35.ImageProcessing.Tests
 {
     [TestClass]
-    public class TestImageResize
+    [OSCondition(OperatingSystems.Windows)]
+    public sealed class TestImageResize
     {
         [DataRow("Freedom35.ImageProcessing.Tests.Resources.clock.bmp")]
         [TestMethod]

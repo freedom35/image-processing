@@ -7,7 +7,8 @@ using System.Collections.Generic;
 namespace Freedom35.ImageProcessing.Tests
 {
     [TestClass]
-    public class TestImageColor
+    [OSCondition(OperatingSystems.Windows)]
+    public sealed class TestImageColor
     {
         /// <summary>
         /// Helper method for test methods.
