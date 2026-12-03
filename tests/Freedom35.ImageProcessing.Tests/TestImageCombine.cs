@@ -5,7 +5,8 @@ using System.Drawing;
 namespace Freedom35.ImageProcessing.Tests
 {
     [TestClass]
-    public class TestImageCombine
+    [OSCondition(OperatingSystems.Windows)]
+    public sealed class TestImageCombine
     {
         [TestMethod]
         public void TestCombineAllNone()

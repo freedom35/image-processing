@@ -5,7 +5,8 @@ using System.Drawing;
 namespace Freedom35.ImageProcessing.Tests
 {
     [TestClass]
-    public class TestImageThreshold
+    [OSCondition(OperatingSystems.Windows)]
+    public sealed class TestImageThreshold
     {
         [DataRow("Freedom35.ImageProcessing.Tests.Resources.clock.bmp", "Freedom35.ImageProcessing.Tests.Resources.clock-otsu.bmp")]
         [TestMethod]

@@ -3,7 +3,8 @@ using Microsoft.VisualStudio.TestTools.UnitTesting;
 namespace Freedom35.ImageProcessing.Tests
 {
     [TestClass]
-    public class TestConvolutionTypeEnum
+    [OSCondition(OperatingSystems.Windows)]
+    public sealed class TestConvolutionTypeEnum
     {
         [DataRow(ConvolutionType.Edge, "Edge")]
         [DataRow(ConvolutionType.EdgeSobelVertical, "Sobel Vertical Edge")]

@@ -4,7 +4,8 @@ using System.Drawing;
 namespace Freedom35.ImageProcessing.Tests
 {
     [TestClass]
-    public class TestImageCrop
+    [OSCondition(OperatingSystems.Windows)]
+    public sealed class TestImageCrop
     {
         [DataRow("Freedom35.ImageProcessing.Tests.Resources.clock.bmp")]
         [DataRow("Freedom35.ImageProcessing.Tests.Resources.clock.jpg")]

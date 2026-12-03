@@ -4,7 +4,8 @@ using System.Drawing.Imaging;
 namespace Freedom35.ImageProcessing.Tests
 {
     [TestClass]
-    public class TestImageConvolution
+    [OSCondition(OperatingSystems.Windows)]
+    public sealed class TestImageConvolution
     {
         [TestMethod]
         public void TestApplyKernelGrayscale()

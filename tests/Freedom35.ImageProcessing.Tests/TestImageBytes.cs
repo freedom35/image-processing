@@ -1,12 +1,12 @@
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using System;
 using System.Drawing;
-using System.Linq;
 
 namespace Freedom35.ImageProcessing.Tests
 {
     [TestClass]
-    public class TestImageBytes
+    [OSCondition(OperatingSystems.Windows)]
+    public sealed class TestImageBytes
     {
         [DataRow("Freedom35.ImageProcessing.Tests.Resources.clock.bmp")]
         [DataRow("Freedom35.ImageProcessing.Tests.Resources.clock.jpg")]
